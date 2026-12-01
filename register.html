@@ -18,9 +18,9 @@
         <nav>
             <ul>
         
-   <li><a href="#home">Home</a></li>
+   <li><a href="home">Home</a></li>
    <li><a href="veturat.html">Veturat</a></li>
-   <li><a href="#veturat">Rreth Nesh</a></li>
+   <li><a href="veturat">Rreth Nesh</a></li>
    <li><a href="login.html">Login</a></li>
    <li><a href="register.html">Regjistrohu</a></li>
 
@@ -36,18 +36,18 @@
 
 
             <div>
-                <label for="Emri">Emri:</label>
+                <label for="emri">Emri:</label>
                 <input type="text" id="emri" name="emri" required>
             </div>
 
             <div>
-                <label for="Mbiemri">Mbiemri:</label>
+                <label for="mbiemri">Mbiemri:</label>
                 <input type="text" id="mbiemri" name="mbiemri" required>
             </div>
 
             <div>
-                <label for="E-mail:">E-mail:</label>
-                <input type="email" id="emri" name="emri" required>
+                <label for="e-mail">E-mail:</label>
+                <input type="email" id="e-mail" name="e-mail" required>
             </div>
 
             <div>
@@ -60,24 +60,39 @@
                     <option>Obiliq</option>
                     <option>Podujeve</option>
                     <option>Ferizaj</option>
-                    <option>Tjeter/option>
+                    <option>Tjeter</option>
                 </select>
                 </div>
 
                 <div>
-                <label for="Datelindja">Datelindja:</label>
+                <label for="datelindja">Datelindja:</label>
                 <input type="date" id="datelindja" name="datelindja" required>
+                </div>
+
+
+                <div>
+                    <p>Lloji i klientit</p>
+                    <input type="radio" id="individual" name="lloji_klientit" value="individual">
+                    <label for="individual">Individual</label>
+
+                    <input type="radio" id="kompani" name="lloji_klientit" value="kompani">
+                    <label for="kompani">Kompani</label>
                 </div>
 
                 
                 <div>
-                <label for="Password">Fjalekalimi:</label>
+                <label for="password">Fjalekalimi:</label>
                 <input type="password" id="password" name="password" required>
                 </div>
 
                 <div>
                 <label for="konfirmimi">Perserit fjalekalimin</label>
                 <input type="password" id="konfirmimi" name="konfirmimi" required>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="kushtet" name="kushtet" required>
+                    <label for="kushtet">Pranoj kushtet e perdorimit dhe te privatesise</label>
                 </div>
 
 
@@ -93,12 +108,6 @@
                     <p>2026 GorillaRent. Te gjitha te drejtat e rezervuara</p>
                 </footer>
 
-
-            </div>
-        </form>
-    </section>
-
-            
 
 
 
