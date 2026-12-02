@@ -110,3 +110,151 @@ main{
 }
 
 
+
+
+
+.titull {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.nentitull {
+    text-align: center;
+    color: #64748b;
+    font-size: 1.1rem;
+    margin-bottom: 36px;
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.rresht {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: #ffffff;
+    padding: 18px 22px;
+    border-left: 4px solid #f59e0b;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.rresht h3 {
+    font-size: 1.1rem;
+    color: #0f172a;
+    font-weight: 700;
+
+}
+
+.rresht p {
+    color: #64748b;
+    font-size: 0.95rem;
+    text-align: right;
+}
+
+.footer {
+    background-color:#0f172a;
+    color: #94a3b8;
+    padding: 55px 0 20px 0;
+    margin-top: auto;
+}
+
+.footer-rresht {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.footer-rresht>div {
+    flex: 1 1 250px;
+}
+
+.footer-rresht h3 {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.footer-rresht p,
+.footer-rresht ul li {
+    font-size: 0.92rem;
+}
+
+.footer-rresht ul {
+    list-style: none;
+}
+
+.footer-rresht ul li {
+    margin-bottom: 10px;
+}
+
+.footer-rresht ul li a {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-rresht ul li a:hover {
+    color: #f59e0b;
+}
+
+.footer > p {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 20px;
+}
+
+@media (max-width: 640px) {
+    header .box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    nav ul li,
+    nav ul li a{
+        display: block;
+        width: 100%;
+    }
+
+    .hero h2{
+        font-size: 1.8rem;
+    }
+
+    .pse {
+        padding: 45px 0;
+    }
+
+    .rresht {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+    
+    .rresht p {
+        text-align: left;
+    }
+
+    .footer-rresht {
+        flex-direction: column;
+        text-align: center;
+    }
+}
