@@ -20,7 +20,7 @@
         
    <li><a href="home">Home</a></li>
    <li><a href="veturat.html">Veturat</a></li>
-   <li><a href="veturat">Rreth Nesh</a></li>
+   <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
    <li><a href="login.html">Login</a></li>
    <li><a href="register.html">Regjistrohu</a></li>
 
@@ -30,27 +30,28 @@
 
     <section class="pjesa-regjistrimit">
         <h2>Krijo llogari</h2>
-        <p>Regjistrohu per rezervim veturave</p>
+        <p class="pershkrimi-regjistrimit">Regjistrohu per rezervim veturave</p>
 
         <form id="registerForm">
 
 
-            <div>
+            <div class="registerForm">
+                
                 <label for="emri">Emri:</label>
                 <input type="text" id="emri" name="emri" required>
             </div>
 
-            <div>
+            <div class="fusha-forma">
                 <label for="mbiemri">Mbiemri:</label>
                 <input type="text" id="mbiemri" name="mbiemri" required>
             </div>
 
-            <div>
+            <div class="fusha-forma">
                 <label for="e-mail">E-mail:</label>
                 <input type="email" id="e-mail" name="e-mail" required>
             </div>
 
-            <div>
+            <div class="fusha-forma">
                 <label for="qyteti">Qyteti:</label>
                 <select id="qyteti" name="qyteti" required>
                     <option value="">Zgjidh qytetin</option>
@@ -64,13 +65,13 @@
                 </select>
                 </div>
 
-                <div>
+                <div class="fusha-forma">
                 <label for="datelindja">Datelindja:</label>
                 <input type="date" id="datelindja" name="datelindja" required>
                 </div>
 
 
-                <div>
+                <div class="grupi-radio">
                     <p>Lloji i klientit</p>
                     <input type="radio" id="individual" name="lloji_klientit" value="individual">
                     <label for="individual">Individual</label>
@@ -80,17 +81,17 @@
                 </div>
 
                 
-                <div>
+                <div class="fusha-forma">
                 <label for="password">Fjalekalimi:</label>
                 <input type="password" id="password" name="password" required>
                 </div>
 
-                <div>
+                <div class="fusha-forma">
                 <label for="konfirmimi">Perserit fjalekalimin</label>
                 <input type="password" id="konfirmimi" name="konfirmimi" required>
                 </div>
 
-                <div>
+                <div class="grupi-checkbox">
                     <input type="checkbox" id="kushtet" name="kushtet" required>
                     <label for="kushtet">Pranoj kushtet e perdorimit dhe te privatesise</label>
                 </div>
@@ -100,16 +101,43 @@
 
                 </form>
 
-                <p>Keni llogari <a href="login.html">Hyr ketu</a></p>
+                <p class="teksti-fundit">Keni llogari <a href="login.html">Hyr ketu</a></p>
 
                 </section>
 
-                <footer>
-                    <p>2026 GorillaRent. Te gjitha te drejtat e rezervuara</p>
-                </footer>
 
 
 
+         <footer class="footer">
+    <div class="box">
+        <div class="footer-rresht">
+            <div class="footer-kolona">
+                <h3>GorillaRent</h3>
+                <p>Qira veturash moderne me çmime të volitshme dhe shërbim të shpejtë në gjithë vendin.</p>
+            </div>
+
+            <div class="footer-kolona">
+                <h3>Linqe të shpejta</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="veturat.html">Veturat</a></li>
+                    <li><a href="rreth-nesh.html">Rreth Nesh</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Regjistrohu</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-kolona">
+                <h3>Kontakt</h3>
+                <p>Prishtinë, Kosovë</p>
+                <p>Tel: +383 44 000 000</p>
+                <p>Email: info@gorillarent.com</p>
+            </div>
+        </div>
+
+        <p class="te-drejtat">2026 GorillaRent. Të gjitha të drejtat e rezervuara.</p>
+    </div>
+</footer>
 
 
 </body>

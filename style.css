@@ -269,6 +269,12 @@ main{
 
 /* css i veturave */
 
+header .box{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+
 header h1 a{
     color: #f59e0b;
     text-decoration: none;
@@ -344,4 +350,100 @@ header h1 a{
         max-width: 340px;
     }
 }
-    
+
+
+/* vazhdim i css te regjistrit */
+
+.pjesa-regjistrimit{
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 5px solid #f59e0b;
+    border-radius: 10px;
+}
+
+
+.pjesa-regjistrimit h2{
+    text-align: center;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.pershkrimi-regjistrimit{
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.fush-forma{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.fush forma label,
+.grupi-radio p{
+    font-weight: 600;
+    color: #0f172a;
+}
+
+
+.fush-forma input,
+.fush-forma select{
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.92rem;
+}
+
+.grupi-radio{
+    margin-bottom: 15px;
+}
+
+.grupi-radio p{
+    margin-bottom: 6px;
+}
+
+.grupi-radio label{
+    font-weight: 400;
+    margin-right: 16px;
+}
+
+.grupi-checkbox{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.grupi-checkbox label{
+    font-size: 0.9rem;
+    color: #1e293b
+}
+
+#registerForm button{
+    width: 100%;
+    padding: 11px;
+    background-color: #f59e0b;
+    color: #0f172a;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#registerForm button:hover{
+    background-color: #d97706;
+}
+
+@media (max-width: 640px) {
+    .pjesa-regjistrimit{
+        margin: 24px 16px;
+        padding: 20px;
+    }
+}
+
+
