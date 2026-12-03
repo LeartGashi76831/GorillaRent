@@ -270,9 +270,17 @@ main{
 
 
 /* css i veturave */
+
+header h1 a{
+    color: #f59e0b;
+    text-decoration: none;
+}
+
+
 .lista-veturave{
     display: flex;
     justify-content: center;
+    align-items: stretch;
     gap: 24px;
     flex-wrap: wrap;
     max-width: 1100px;
