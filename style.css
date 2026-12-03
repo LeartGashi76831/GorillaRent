@@ -446,4 +446,109 @@ header h1 a{
     }
 }
 
+/* CSS per login-in*/
 
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 24px;
+}
+
+.pjesa-login {
+    width: 100%;
+    max-width: 440px;
+    background-color: #ffffff;
+    padding: 36px 28px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    border-top: 5px solid #f59e0b;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.pjesa-login h2 {
+    font-size: 1.7rem;
+    color: #0f172a;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.pershkrimi-login {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+#loginForm > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+#loginForm label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #0f172a;
+}
+
+#loginForm input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #1e293b;
+}
+
+#loginForm input:focus {
+    outline: none;
+    border-color: #f59e0b;
+}
+
+#loginForm button {
+    width: 100%;
+    padding: 12px;
+    background-color: #f59e0b;
+    color: #0f172a;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    margin-top: 6px;
+}
+
+#loginForm button:hover {
+    background-color: #d97706;
+}
+
+.teksti-fundit {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.92rem;
+    color: #64748b;
+}
+
+.teksti-fundit a {
+    color: #0f172a;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.teksti-fundit a:hover {
+    color: #f59e0b;
+}
+
+@media (max-width: 640px) {
+    main {
+        padding: 32px 16px;
+    }
+
+    .pjesa-login {
+        padding: 26px 20px;
+    }
+}
