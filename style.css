@@ -548,3 +548,58 @@ header h1 a{
         padding: 26px 20px;
     }
 }
+
+
+/* CSS per rreth nesh*/
+ 
+.rreth-nesh {
+    padding: 60px 0;
+}
+
+.rreth-rresht {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+    .rreth-foto {
+    flex: 1;
+}
+
+.rreth-foto img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.rreth-tekst {
+    flex: 1;
+}
+
+.rreth-tekst h2 {
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 14px;
+}
+
+.rreth-tekst p {
+    color: #475569;
+    font-size: 1rem;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 768px) {
+    .rreth-rresht {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .rreth-foto img {
+        height: 220px;
+    }
+
+    .rreth-tekst {
+        text-align: center;
+    }
+}
