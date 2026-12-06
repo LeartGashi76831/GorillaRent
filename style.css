@@ -25,7 +25,7 @@ header{
     background-color:  #0f172a;
     color: #ffffff;
     padding: 18px 0;
-    box-shadow: 0 4px 12 rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     position: sticky;
     top: 0;
 }
@@ -62,7 +62,7 @@ nav ul li a{
     transition: all 0.25s ease;
 }
 
-nav ul li a hover{
+nav ul li a:hover{
     background-color: #f59e0b;
     color: #0f172a;
 }
@@ -98,7 +98,7 @@ main{
     font-weight: 700;
     padding: 12px 26px;
     border-radius: 6px;
-    transition: background-color 0.25 ease;
+    transition: background-color 0.25s ease;
 }
 
 .btn:hover{
@@ -310,8 +310,8 @@ header h1 a{
 
 .karta h3{
     font-size: 1.2rem;
-    color: #0f172a
-}
+    color: #0f172a;
+}   
 
 .karta p{
     color: #64748b;
@@ -384,7 +384,7 @@ header h1 a{
     margin-bottom: 15px;
 }
 
-.fush forma label,
+.fush-forma label,
 .grupi-radio p{
     font-weight: 600;
     color: #0f172a;
@@ -421,7 +421,7 @@ header h1 a{
 
 .grupi-checkbox label{
     font-size: 0.9rem;
-    color: #1e293b
+    color: #1e293b;
 }
 
 #registerForm button{
@@ -448,16 +448,12 @@ header h1 a{
 
 /* CSS per login-in*/
 
-main {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 50px 24px;
-}
+
 
 .pjesa-login {
     width: 100%;
     max-width: 440px;
+    margin: 50px auto;
     background-color: #ffffff;
     padding: 36px 28px;
     border-radius: 12px;
