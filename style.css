@@ -603,3 +603,24 @@ header h1 a{
         text-align: center;
     }
 }
+
+/* vazhdim i css tek rreth nesh shtese */
+.butonat-foto-rreth{
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.butonat-foto-rreth button{
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #f59e0b;
+    color: #0f172a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.butonat-foto-rreth button:hover{
+    background-color: #d97706;
+}
