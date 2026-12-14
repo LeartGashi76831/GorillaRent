@@ -33,27 +33,26 @@
     </div>
     </header>
 
+    <main>
     <section class="pjesa-regjistrimit">
         <h2>Krijo llogari</h2>
         <p class="pershkrimi-regjistrimit">Regjistrohu per rezervim veturave</p>
 
         <form id="registerForm">
-
-
             <div class="fusha-forma">
                 
                 <label for="emri">Emri:</label>
-                <input type="text" id="emri" name="emri" required>
+                <input type="text" id="emri" name="emri" minlength="2" placeholder="Shkruaj emrin" required>
             </div>
 
             <div class="fusha-forma">
                 <label for="mbiemri">Mbiemri:</label>
-                <input type="text" id="mbiemri" name="mbiemri" required>
+                <input type="text" id="mbiemri" name="mbiemri" minlength="2" placeholder="Shkruaj mbiemrin" required>
             </div>
 
             <div class="fusha-forma">
                 <label for="e-mail">E-mail:</label>
-                <input type="email" id="e-mail" name="e-mail" required>
+                <input type="email" id="e-mail" name="e-mail" placeholder="email@example.com" required>
             </div>
 
             <div class="fusha-forma">
@@ -72,13 +71,13 @@
 
                 <div class="fusha-forma">
                 <label for="datelindja">Datelindja:</label>
-                <input type="date" id="datelindja" name="datelindja" required>
+                <input type="date" id="datelindja" name="datelindja" max="2008-12-31" required>
                 </div>
 
 
                 <div class="grupi-radio">
                     <p>Lloji i klientit</p>
-                    <input type="radio" id="individual" name="lloji_klientit" value="individual">
+                    <input type="radio" id="individual" name="lloji_klientit" value="individual" required>
                     <label for="individual">Individual</label>
 
                     <input type="radio" id="kompani" name="lloji_klientit" value="kompani">
@@ -88,12 +87,12 @@
                 
                 <div class="fusha-forma">
                 <label for="password">Fjalekalimi:</label>
-                <input type="password" id="password" name="password" required>
+                <input type="password" id="password" name="password" minlength="6" placeholder="Minimum 6 karaktere" required>
                 </div>
 
                 <div class="fusha-forma">
                 <label for="konfirmimi">Perserit fjalekalimin</label>
-                <input type="password" id="konfirmimi" name="konfirmimi" required>
+                <input type="password" id="konfirmimi" name="konfirmimi"  required>
                 </div>
 
                 <div class="grupi-checkbox">
@@ -109,9 +108,7 @@
                 <p class="teksti-fundit">Keni llogari <a href="login.html">Hyr ketu</a></p>
 
                 </section>
-
-
-
+            </main>
 
          <footer class="footer">
     <div class="box">
