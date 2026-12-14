@@ -377,22 +377,22 @@ header h1 a{
     margin-bottom: 20px;
 }
 
-.fush-forma{
+.fusha-forma{
     display: flex;
     flex-direction: column;
     gap: 6px;
     margin-bottom: 15px;
 }
 
-.fush-forma label,
+.fusha-forma label,
 .grupi-radio p{
     font-weight: 600;
     color: #0f172a;
 }
 
 
-.fush-forma input,
-.fush-forma select{
+.fusha-forma input,
+.fusha-forma select{
     padding: 10px 12px;
     border: 1px solid #cbd5e1;
     border-radius: 6px;
